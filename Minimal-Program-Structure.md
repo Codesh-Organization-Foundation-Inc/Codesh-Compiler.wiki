@@ -86,3 +86,16 @@ By convention, the arguments parameter will be named **מנחות** (offerings).
 - **`מנחות`:** *(name of argument)*
 
 We then define the method's scope using `ויאמר`/`ויתם` blocks.
+
+## Final Resullt
+Putting it al together:
+
+```codesh
+בס"ד  
+וישב בארץ ישראל:
+
+ויהי עצם ושמו תוכנית נגלה היה ויאמר:
+    ויהי מעשה ושמו בראשית לכל־נגלה היה ויקח כתובים כמסדר ושמו מנחות ויאמר:
+    ויתם:
+ויתם:
+```
