@@ -36,7 +36,7 @@ By convention, the arguments parameter will be named **מנחות** (offerings).
 - **`בראשית:`:** *(name of class)*
 
 **Modifiers:**
-- **`כל־:`:** static
+- **`לכל־:`:** static
 - **`גלה:`:** public
 - **`היה`:** it was
 
