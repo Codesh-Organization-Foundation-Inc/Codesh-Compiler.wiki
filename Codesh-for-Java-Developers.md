@@ -2,6 +2,8 @@ Codesh derives its type system from Java, including its object-oriented principl
 
 If you’re a Java developer, you can use the table below as a reference to understand how certain keywords can translate into Codesh.
 
+Note that some keywords exist purely for grammar fluffing and therefore do not have a Java alternative.
+
 # Keywords and Java Mapping
 
 ## Core Syntax
@@ -226,10 +228,3 @@ If you’re a Java developer, you can use the table below as a reference to unde
 | protected | קדשה | |
 | final | תמות ולא־תתחלף | |
 | extends | בת־ | |
-
-## Notes
-
-- Codesh is **not a direct translation of Java**, but a thematic reinterpretation.
-- Some constructs exist only for stylistic or narrative reasons.
-- All mappings ultimately compile into valid JVM bytecode.
-
