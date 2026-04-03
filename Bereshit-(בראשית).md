@@ -14,7 +14,7 @@ This page will guide you in creating your first executable Codesh program.
 
 ---
 
-For code to be executable, at least one class must declare a method of the Bereshit signature:
+For code to be executable, at least **one** class must declare a method of the Bereshit signature:
 ```
 מעשה ושמו בראשית ויקח כתובים כמסדר
 ```
