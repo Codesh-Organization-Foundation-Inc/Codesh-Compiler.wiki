@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Minimal Program Structure
 
 Every Codesh source file follow this structure:
