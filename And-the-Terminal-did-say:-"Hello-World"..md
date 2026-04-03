@@ -54,7 +54,7 @@ To print "`היי אמא`" to the terminal, we will pass `יקרא היי אמא
 - **`יקרא היי אמא לאמר`:** *(parameter)*
 - **`כי־טוב`:** and God saw that it was good. *(end of supplying parameters)*
 
-In English, the above reads: *"And the terminal did say: "Hi Mom", and God saw that it was good."*
+In English, the above reads: *"And the Terminal did say: "Hi Mom", and God saw that it was good."*
 
 >[!NOTE]
 > The *"named parameter"*'s value **does not matter at all**.  
