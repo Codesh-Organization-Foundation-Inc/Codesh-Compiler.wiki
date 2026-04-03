@@ -1,8 +1,11 @@
 # Keywords and Java Mapping
+# ---- NOT FINISHED YET ----
 
 Codesh maps Java keywords and operators into Biblical Hebrew equivalents.
 
 This mapping is central to how Codesh compiles into JVM bytecode.
+
+Not all the keywords in Codesh exists in Java
 
 ---
 
