@@ -49,7 +49,7 @@ By convention, the arguments parameter will be named **מנחות** (offerings).
 
 We then define the method's scope using `ויאמר`/`ויתם` blocks.
 
-## Final Resullt
+## Final Result
 All methods **must be present within a class**.
 
 Putting it all together:
