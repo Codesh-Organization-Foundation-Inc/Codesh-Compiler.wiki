@@ -1,6 +1,6 @@
 This page will guide you in creating your first executable Codesh program.
 
-### TL;DR
+**TL;DR:**
 
 ```codesh
 בס"ד  
