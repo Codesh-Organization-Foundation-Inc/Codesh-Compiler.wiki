@@ -4,7 +4,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🧱 Structural Keywords
+## Structural Keywords
 
 | Codesh | Java | Description |
 |--------|------|------------|
@@ -16,7 +16,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🔓 Access Modifiers
+## Access Modifiers
 
 | Codesh | Java |
 |--------|------|
@@ -26,7 +26,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## ⚙️ Modifiers
+## Modifiers
 
 | Codesh | Java |
 |--------|------|
@@ -36,7 +36,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🧬 Inheritance & Interfaces
+## Inheritance & Interfaces
 
 | Codesh | Java |
 |--------|------|
@@ -45,7 +45,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🏗 Object Creation
+## Object Creation
 
 | Codesh | Java |
 |--------|------|
@@ -55,7 +55,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 📦 Packages & Imports
+## Packages & Imports
 
 | Codesh | Java |
 |--------|------|
@@ -65,7 +65,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🔁 Control Flow
+## Control Flow
 
 ### Conditionals
 
@@ -106,7 +106,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## ⚠️ Exception Handling
+## Exception Handling
 
 | Codesh | Java |
 |--------|------|
@@ -117,7 +117,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🔢 Primitive Types
+## Primitive Types
 
 | Codesh | Java |
 |--------|------|
@@ -132,7 +132,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🔤 Special Values
+## Special Values
 
 | Codesh | Java |
 |--------|------|
@@ -142,7 +142,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🧮 Operators
+## Operators
 
 ### Arithmetic
 
@@ -202,7 +202,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🧠 Type & Casting
+## Type & Casting
 
 | Codesh | Java |
 |--------|------|
@@ -211,7 +211,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 📚 Arrays
+## Arrays
 
 | Codesh | Java |
 |--------|------|
@@ -220,7 +220,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🔤 Variables
+## Variables
 
 | Codesh | Java |
 |--------|------|
@@ -228,7 +228,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🧾 Syntax Symbols
+## Syntax Symbols
 
 | Codesh | Java |
 |--------|------|
@@ -238,7 +238,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🔁 Method Invocation
+## Method Invocation
 
 | Codesh | Java |
 |--------|------|
@@ -247,7 +247,7 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 ---
 
-## 🧠 Notes
+## Notes
 
 - Codesh is **not a direct translation of Java**, but a thematic reinterpretation.
 - Some constructs exist only for stylistic or narrative reasons.
