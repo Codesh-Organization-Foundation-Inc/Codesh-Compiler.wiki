@@ -71,7 +71,7 @@ By convention, the arguments parameter will be named **מנחות** (offerings).
 - **`ויהי`:** And there was a... *(creation)*
 - **`מעשה`:** method 
 - **`ושמו`:** and its name was...
-- **`ראשית:`:** *(name of class)*
+- **`בראשית:`:** *(name of class)*
 
 **Modifiers:**
 - **`כל־:`:** static
