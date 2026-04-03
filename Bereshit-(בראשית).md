@@ -29,7 +29,7 @@ By convention, the arguments parameter will be named **מנחות** (offerings).
 ויתם:
 ```
 
-### Exmplanation
+### Explanation
 - **`ויהי`:** And there was a... *(creation)*
 - **`מעשה`:** method 
 - **`ושמו`:** and its name was...
@@ -42,7 +42,7 @@ By convention, the arguments parameter will be named **מנחות** (offerings).
 
 **Parameters:**
 - **`ויקח`:** and it took...
-- **`תובים:`:** text
+- **`כתובים:`:** text
 - **`מסדר:`:** as an arrangement *(array)*
 - **`ושמו`:** and its name was...
 - **`מנחות`:** *(name of argument)*
