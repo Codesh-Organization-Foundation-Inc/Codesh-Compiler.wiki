@@ -2,14 +2,56 @@
 
 ## Minimal Program Structure
 
-Every Codesh source file ("ספר") must follow this structure:
+Every Codesh source file follow this structure:
 
-1. Opening declaration (בס״ד / בע״ה / אי״א)
-2. Origin land declaration
-3. Code body
+1. Opening declaration (typically `בס"ד`)
+2. Origin of land declaration
+3. Class(es)
 
 ## Example
+```codesh
+בס"ד  
+וישב בארץ ישראל:
+
+ויהי עצם ושמו תוכנית נגלה היה ויאמר:
+ויתם:
 ```
+
+Equivilant to:
+```java
+public class תוכנית {
+}
+```
+
+### Explanation
+- `**ויהי:**` And there was a... *(creation)*
+- `**עצם:**` class
+- `**ושמו:**` and its name was...
+- `**תוכנית:**` *(name of class)*
+
+To declare the class to be public, we can specify the **Nigle modifier**:
+- `**נגלה:**` public
+- `**היה:**` it was
+
+Closing the modifiers list **requires** the `היה` keyword.
+
+We then define the class scope using `ויאמר`/`ויתם` blocks.
+
+## Important Rules
+
+- Every line must end with `:`
+- A file must begin with a valid opening declaration
+
+## Bereshit Method
+For code to be executable, at least one class must declare a method of the Bereshit signature:
+```
+מעשה ושמו בראשית ויקח כתובים כמסדר
+```
+
+By convention, the arguments parameter will be named **מנחות** (offerings).
+
+## Example
+```codesh
 בס"ד  
 וישב בארץ ישראל:
 
@@ -19,8 +61,3 @@ Every Codesh source file ("ספר") must follow this structure:
     ויתם:
 ויתם:
 ```
-## Important Rules
-
-- Every line must end with `:`
-- File must begin with a valid opening declaration
-- A main method must exist (`בראשית`)
