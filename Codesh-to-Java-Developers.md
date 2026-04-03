@@ -1,11 +1,6 @@
-# Keywords and Java Mapping
-# ---- NOT FINISHED YET ----
+Codesh derives its type system from Java, including its object-oriented principles and structure.
 
-Codesh maps Java keywords and operators into Biblical Hebrew equivalents.
-
-This mapping is central to how Codesh compiles into JVM bytecode.
-
-Not all the keywords in Codesh exists in Java
+If you’re a Java developer, you can use the table below as a reference to understand how familiar concepts can translate into Codesh.
 
 ---
 
