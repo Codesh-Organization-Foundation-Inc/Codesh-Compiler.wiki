@@ -22,14 +22,14 @@ public class תוכנית {
 ```
 
 ### Explanation
-- `**ויהי:**` And there was a... *(creation)*
-- `**עצם:**` class
-- `**ושמו:**` and its name was...
-- `**תוכנית:**` *(name of class)*
+- **`ויהי:`** And there was a... *(creation)*
+- **`עצם:`** class
+- **`ושמו:`** and its name was...
+- **`תוכנית:`** *(name of class)*
 
 To declare the class to be public, we can specify the **Nigle modifier**:
-- `**נגלה:**` public
-- `**היה:**` it was
+- **`נגלה:`** public
+- **`היה:`** it was
 
 Closing the modifiers list **requires** the `היה` keyword.
 
