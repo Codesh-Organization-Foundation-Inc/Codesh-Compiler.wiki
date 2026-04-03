@@ -1,6 +1,6 @@
 Codesh derives its type system from Java, including its object-oriented principles and structure.
 
-If you’re a Java developer, you can use the table below as a reference to understand how familiar concepts can translate into Codesh.
+If you’re a Java developer, you can use the table below as a reference to understand how certain keywords can translate into Codesh.
 
 ---
 
