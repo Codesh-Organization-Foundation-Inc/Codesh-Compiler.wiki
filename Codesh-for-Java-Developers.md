@@ -115,7 +115,7 @@ Note that some keywords exist purely for grammar fluffing and therefore do not h
 | null | תהו | | |
 | [] | כמסדר | | |
 | [i] | במקום | `<מערך> במקום <ערך>` | שַׁל־נְעָלֶ֙יךָ֙ מֵעַ֣ל רַגְלֶ֔יךָ כִּ֣י **הַמָּק֗וֹם** אֲשֶׁ֤ר אַתָּה֙ עוֹמֵ֣ד עָלָ֔יו אַדְמַת־קֹ֖דֶשׁ הֽוּא (שמות פרק ג' פס' ה') |
-| length | אורכו של / ואורכו | | |
+| length | אורכו של | | |
  
  
 ## Conditions & Logic
