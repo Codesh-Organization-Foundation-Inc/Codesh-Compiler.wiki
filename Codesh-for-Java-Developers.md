@@ -4,6 +4,15 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 Note that some keywords exist purely for grammar fluffing and therefore do not have a Java alternative.
 
+## Punctuation
+ 
+| Java | Codesh | Example | Explanation |
+|------|--------|---------|------------|
+| ; | : | | |
+| , | ו־ | | |
+| . | ל־ | | |
+
+
 ## Core Syntax
  
 | Java | Codesh | Example | Explanation |
@@ -19,6 +28,7 @@ Note that some keywords exist purely for grammar fluffing and therefore do not h
 | package | וישב בארץ | |וַיֵּ֥צֵא קַ֖יִן מִלִּפְנֵי֣ יְהוָ֑ה **וַיֵּ֥שֶׁב בְּאֶֽרֶץ**־נ֖וֹד קִדְמַת־עֵֽדֶן׃ (בראשית פרק ג' פס' ט"ז) הביטוי "וישב בארץ" מתאר את התיישבותו של אדם בארץ מסוימת.במסגרת שפת קודש, ספר קודש מתיישב תמיד בארץ המוגדרת בתיקיית המקור. |
 | import | ויבא את | | |
 | import static | ויבא לכל־את | | |
+| * / ? | כולל | | [כולל (היישוב הישן) – ויקיפדיה](https://he.wikipedia.org/wiki/%D7%9B%D7%95%D7%9C%D7%9C_(%D7%94%D7%99%D7%99%D7%A9%D7%95%D7%91_%D7%94%D7%99%D7%A9%D7%9F)) |
 | (none) | ויהי | | |
 | (none) | ושמו | |וּלְרִבְקָ֥ה אָ֖ח **וּשְׁמ֣וֹ** לָבָ֑ן וַיָּ֨רׇץ לָבָ֧ן אֶל־הָאִ֛ישׁ הַח֖וּצָה אֶל־הָעָֽיִן׃ (בראשית פרק כ"ד פס' כ"ט). |
 | (none) | היה | | |
@@ -28,17 +38,13 @@ Note that some keywords exist purely for grammar fluffing and therefore do not h
  
 | Java | Codesh | Example | Explanation |
 |------|--------|---------|------------|
-| class | עצם | | |
-| enum | מניין | | |מצאנו כי מערכת הספירה ה־"יהודית" ביותר מדמה מניין |
+| class | עצם | `ויהי עצם ושמו <שם> (<מאפיינים> היה)` | |
 | interface | צלם | | ה' ברא את האדם בצלמו: "וַיִּבְרָא אֱלֹהִים אֶת הָאָדָם **בְּצַלְמוֹ**, **בְּצֶלֶם** אֱלֹהִים בָּרָא אֹתוֹ" (בראשית פרק א' פס' כ"ז) .מכאן ניתן להבים כי האדם יורש מאותו ה־interface של ה'. |
 | public | נגלה | | |
 | private | נחבא | | "וַֽיִּשְׁמְע֞וּ אֶת־ק֨וֹל יְהוָ֧ה אֱלֹהִ֛ים מִתְהַלֵּ֥ךְ בַּגָּ֖ן לְר֣וּחַ הַיּ֑וֹם **וַיִּתְחַבֵּ֨א** הָֽאָדָ֜ם וְאִשְׁתּ֗וֹ מִפְּנֵי֙ יְהוָ֣ה אֱלֹהִ֔ים בְּת֖וֹךְ עֵ֥ץ הַגָּֽן" (בראשית פרק ג' פס' ח) |
 | protected | קדש | | דבר אשר קדוש הינו דבר אשר מוגן |
 | final | ימות ולא־יתחלף | | [[https://www.kan.org.il/content/kan-news/politic/965364/]] |
 | static | לכל־ | |וּֽלְכׇל־חַיַּ֣ת הָ֠אָרֶץ וּלְכׇל־ע֨וֹף הַשָּׁמַ֜יִם וּלְכֹ֣ל ׀ רוֹמֵ֣שׂ עַל־הָאָ֗רֶץ אֲשֶׁר־בּוֹ֙ נֶ֣פֶשׁ חַיָּ֔ה אֶת־כׇּל־יֶ֥רֶק עֵ֖שֶׂב לְאׇכְלָ֑ה וַֽיְהִי־כֵֽן׃ (בראשית פרק ג' פס' ל') ה׳ נותן לכל בעלי החיים את הצמחים והעשב למאכל משמע שאפשור מאכל הצמחים והעשבים  הינו דבר סטטי בעצם הבהמה |
-| @interface | חותם | | |
-| @ | והיה | | |
-| @Override | ויגזול | | פעולת גזילה במקרא משמעותה לקיחת בעלות בכפיה או חוסר רצון האדם בשאלה. פעולת הדריסה לוקחת בעלות מלאה על המעשה מאביו באי־אפשרות ערעור, ועל־כן גוזלת את זכויותיו. |
  
  
 ## Methods & Functions
@@ -155,16 +161,6 @@ Note that some keywords exist purely for grammar fluffing and therefore do not h
 | throw | גזר | | |
  
  
-## Punctuation
- 
-| Java | Codesh | Example | Explanation |
-|------|--------|---------|------------|
-| ; | : | | |
-| , | ו־ | | |
-| . | ל־ | | |
-| * / ? | כולל | | [כולל (היישוב הישן) – ויקיפדיה](https://he.wikipedia.org/wiki/%D7%9B%D7%95%D7%9C%D7%9C_(%D7%94%D7%99%D7%99%D7%A9%D7%95%D7%91_%D7%94%D7%99%D7%A9%D7%9F)) |
- 
- 
 ## Comments
  
 | Java | Codesh | Example | Explanation |
@@ -185,3 +181,11 @@ Note that some keywords exist purely for grammar fluffing and therefore do not h
 | protected | קדשה | | |
 | final | תמות ולא־תתחלף | | |
 | extends | בת־ | | |
+
+## Not Implemented Yet
+| Java | Codesh | Example | Explanation |
+|------|--------|---------|------------|
+| @interface | חותם | | |
+| @ | והיה | | |
+| @Override | ויגזול | | פעולת גזילה במקרא משמעותה לקיחת בעלות בכפיה או חוסר רצון האדם בשאלה. פעולת הדריסה לוקחת בעלות מלאה על המעשה מאביו באי־אפשרות ערעור, ועל־כן גוזלת את זכויותיו. |
+| enum | מניין | | |מצאנו כי מערכת הספירה ה־"יהודית" ביותר מדמה מניין |
