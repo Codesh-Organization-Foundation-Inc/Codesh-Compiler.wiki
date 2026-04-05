@@ -8,9 +8,9 @@ Additionally present is an Explanation column for some insight on why we chose t
  
 | Java | Codesh | Example | Explanation |
 |------|--------|---------|------------|
-| ; | : | | |
+| ; | : | | Modern versions of the Hebrew Bible end verses with `:` |
 | , | ו־ | | |
-| . | ל־ | | |
+| . | ל־ | | Goes well with מסוף ל־אמר |
 
 
 ## Core Syntax
