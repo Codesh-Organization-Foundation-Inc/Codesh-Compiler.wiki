@@ -4,15 +4,13 @@
 
 Talmud Codesh provides utilities for console output and mathematical operations.
 
----
+## Core Files
 
-# Core Files
-
-## מסוף.אמן (Masof)
+### מסוף.אמן (Masof)
 
 Handles all console output operations.
 
-### Functions
+#### Functions
 
 * **אמר**
   Prints a value and adds a new line
@@ -22,7 +20,7 @@ Handles all console output operations.
   Prints a value without adding a new line
   *(equivalent to `print`)*
 
-### Supported Types
+#### Supported Types
 
 * שלם 
 * רב 
@@ -34,7 +32,7 @@ Handles all console output operations.
 * האם 
 * דבר 
 
-### Examples
+#### Examples
 
 ```codesh
 :ויעש מסוף ל־אמר
@@ -44,11 +42,11 @@ Handles all console output operations.
 
 ---
 
-## מתמט.אמן (Matemat)
+### מתמט.אמן (Matemat)
 
 Provides mathematical operations.
 
-### Functions
+#### Functions
 
 * **סיני**
   Returns the greater of two numbers *(max)*
@@ -65,14 +63,14 @@ Provides mathematical operations.
 * **הגרל־בטווח**
   Returns a random number within a given range
 
-### Supported Types
+#### Supported Types
 
 * שלם
 * רב
 * צף
 * מצף
 
-### Example
+#### Example
 
 ```codesh
 :ויהי שלם ושמו א ויהי שמונה
