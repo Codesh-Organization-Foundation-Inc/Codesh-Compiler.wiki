@@ -4,6 +4,8 @@ If you’re a Java developer, you can use the table below as a reference to unde
 
 Note that some keywords exist purely for grammar fluffing and therefore do not have a Java alternative.
 
+Additionally present is an Explanation column for some insight on why we chose that particular keyword.
+
 ## Punctuation
  
 | Java | Codesh | Example | Explanation |
