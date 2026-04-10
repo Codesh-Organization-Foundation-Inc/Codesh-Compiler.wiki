@@ -39,7 +39,7 @@ public class תוכנית {
 - **`ויהי`:** And there was a... *(creation)*
 - **`עצם`:** class
 - **`שמו:`:** and its name was...
-- **`וכנית`:** *(name of class)*
+- **`תוכנית`:** *(name of class)*
 
 To declare the class to be public, we can specify the **Nigle modifier**:
 - **`נגלה`:** public
