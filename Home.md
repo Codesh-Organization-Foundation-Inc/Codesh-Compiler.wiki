@@ -1,5 +1,8 @@
 Welcome to the Codesh wiki!
 
+# Esolang Wiki
+Before getting serious about Codesh programming, it is recommended to first scout the [Codesh Esolang Wiki](https://esolangs.org/wiki/Codesh_(%D7%A7%D7%95%D7%93%D7%A9)) to better understand the language design.
+
 # Table of Contents
 - [Minimal Program Structure](Minimal-Program-Structure) - Basic rules & syntax of the Codesh programming language
 - [Bereshit (בראשית)](Bereshit-(בראשית)) - Creation of methods & the Main (bereshit) method
