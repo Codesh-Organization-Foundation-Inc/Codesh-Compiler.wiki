@@ -14,9 +14,10 @@ Before getting serious about Codesh programming, it is recommended to first scou
 # IDEs
 [**Kate**](https://kate-editor.org/) and [**KDevelop**](https://kdevelop.org/) offer the best support for RTL coding. Both are extremely recommended for writing in Codesh, with Kate being more lightweight.
 
-Codesh provides support for both editors - including syntax highlighting, indentation, and more. See [this repo](https://github.com/Codesh-Organization-Foundation-Inc/Codesh-for-Kate) for more details.
+[Codesh provides support for both editors](https://github.com/Codesh-Organization-Foundation-Inc/Codesh-for-Kate) - including syntax highlighting, indentation, and more.
 
-The Motzie B'She'ela additionally provides an **LSP mode** that can be enabled using the `--lsp` flag:
+## LSP
+The Motzie B'She'ela is additionally an **LSP** that can be enabled using the `--lsp` flag:
 ```bash
 codeshc --lsp
 ```
