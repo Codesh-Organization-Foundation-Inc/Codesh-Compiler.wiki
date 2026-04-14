@@ -6,7 +6,8 @@ Before getting serious about Codesh programming, it is recommended to first scou
 # Table of Contents
 - [IDEs](#IDEs) - How to easily & comfortably write Codesh
 - [Codesh Terminology](Codesh-Terminology) - Agreed-upon language when speaking of Codesh concepts
-- [Minimal Program Structure](Minimal-Program-Structure) - Basic rules & syntax of the Codesh programming language
+- [Language Conventions](Language-Conventions) - All conventions of Codesh
+- [Minimal Program Structure](Minimal-Program-Structure) - Basic rules & syntax
 - [Bereshit (בראשית)](Bereshit-(בראשית)) - Creation of methods & the Main (bereshit) method
 - [And the Terminal did say: "Hello World".](https://github.com/Codesh-Organization-Foundation-Inc/Codesh-Compiler/wiki/And-the-Terminal-did-say:-%22Hello-World%22.) - Your first "Hello World" program in Codesh
 - [Codesh for Java Developers](Codesh-for-Java-Developers) - Mapping of Java keywords to Codesh ones
