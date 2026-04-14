@@ -40,7 +40,7 @@ When discussing Codesh, the standard vocabulary of computer science has been rep
 # Closing Note: About the Language
 Codesh is designed philosophically to be a roleplay between yourself - the programmer, and *literally* God.
 
-This is why you will many times see compiler errors as if they were written by God himself, directed at you, the "other" Creator:
+This is why you will many times see abominations (compiler errors) as if they were written by God himself, directed at you, the "other" Creator:
 ```log
 וְיַחֲזֶה ה' בַּסֵפֶר לֵאמֹר וְיִתְאַכְזֵב וּמְאַכְזֵב יִהְיֶה פֶּן־רָאָה כִּי הַיּוֹצֵר לֹא תֶּקֶן אֶת הַתּוֹעֵבָה הַשּׁוֹכֶנֶת...
 ```
