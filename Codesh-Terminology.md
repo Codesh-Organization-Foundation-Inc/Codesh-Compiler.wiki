@@ -6,8 +6,6 @@ When discussing Codesh, the standard vocabulary of computer science has been rep
 | Codesh source file                         | ספר                   |
 | Line of code                               | פרק                   |
 | Character position                         | פסוק                  |
-| Method                                     | מעשה                  |
-| Constructor                                | מעשה בריאה            |
 | Parameter                                  | מנחה                  |
 | Library                                    | תלמוד                 |
 | Compile-time error                         | תועבה                 |
@@ -19,6 +17,8 @@ When discussing Codesh, the standard vocabulary of computer science has been rep
 |--------------------------------------------|-----------------------|
 | String                                     | כתובים                |
 | Exception                                  | חטא                   |
+| Method                                     | מעשה                  |
+| Constructor                                | מעשה בריאה            |
 | switch                                     | מחלוקת                |
 | case                                       | צדיק                  |
 | To throw (an exception)                    | גזר                   |
