@@ -48,13 +48,3 @@ To declare the class to be public, we can specify the **Nigle modifier**:
 Closing the modifiers list **requires** the `היה` keyword.
 
 We then define the class' scope using `ויאמר`/`ויתם` blocks.
-
-## Closing Note: About the Language
-Codesh is designed philosophically to be a roleplay between yourself - the programmer, and *literally* God.
-
-This is why you will many times see compiler errors as if they were written by God himself, directed at you, the "other" Creator:
-```log
-וְיַחֲזֶה ה' בַּסֵפֶר לֵאמֹר וְיִתְאַכְזֵב וּמְאַכְזֵב יִהְיֶה פֶּן־רָאָה כִּי הַיּוֹצֵר לֹא תֶּקֶן אֶת הַתּוֹעֵבָה הַשּׁוֹכֶנֶת...
-```
-
-Codesh terminology revolves around this fact as well.
