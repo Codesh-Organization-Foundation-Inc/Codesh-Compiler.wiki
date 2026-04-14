@@ -4,7 +4,7 @@ Welcome to the Codesh wiki!
 Before getting serious about Codesh programming, it is recommended to first scout the [Codesh Esolang Wiki](https://esolangs.org/wiki/Codesh_(%D7%A7%D7%95%D7%93%D7%A9)) to better understand the language design.
 
 # Table of Contents
-- [IDEs](#IDEs) - How to easily & comfortably write Codesh
+- [IDEs](#IDEs) - Easily & comfortably write Codesh code
 - [Codesh Terminology](Codesh-Terminology) - Agreed-upon language when speaking of Codesh concepts
 - [Language Conventions](Language-Conventions) - All special conventions of Codesh
 - [Minimal Program Structure](Minimal-Program-Structure) - Basic rules & syntax
