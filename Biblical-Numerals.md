@@ -56,10 +56,10 @@ Note how the numbers are expressed in **ascending order**.
 
 To write `621000`:
 ```codesh
-שש מאה אלף ושתיים רבבה ואלף
+אלף ושתיים רבבה ושש מאה אלף
 ```
 
 This can also be written as:
 ```codesh
-אלף ושתיים רבבה ושש מאה אלף
+שש מאה אלף ושתיים רבבה ואלף
 ```
