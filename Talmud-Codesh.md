@@ -1,5 +1,3 @@
-# Talmud Codesh
-
 **Talmud Codesh** is the standard library - or talmud - of **Codesh**.
 
 Talmud Codesh provides utilities for console output and mathematical operations.
