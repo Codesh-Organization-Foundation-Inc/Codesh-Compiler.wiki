@@ -33,18 +33,21 @@ To write `127`:
 שבע ועשרים ומאה
 ```
 
-This can also be written as:
-```codesh
-שבע ועשרים ומאה
-```
+> [!NOTE]
+> The writing convention of biblical numbers is in *ascending* order - **smallest to largest number**. This follows the "regular" numbers writing system found in the Tanakh.
+>
+> The following is also accepted but less conventional:
+> ```codesh
+> מאה ועשרים ושבע
+> ```
 
 ## Multiplication
 Numerals can be multiplied by other numerals **of powers of ten**.
 
 Multiplication is achieved by writing numerals near each-other without the "ו" prefix.
 
-### Example
-To write `600000`:
+### Examples
+#### `600000`
 ```codesh
 שש מאה אלף
 ```
@@ -52,14 +55,10 @@ To write `600000`:
 
 Note how the numbers are expressed in **ascending order**.
 
----
+> [!IMPORTANT]
+> Unlike addition - where the writing order matters less - multiplication order is **enforced**.
 
-To write `621000`:
+#### `621000`
 ```codesh
 אלף ושתיים רבבה ושש מאה אלף
-```
-
-This can also be written as:
-```codesh
-שש מאה אלף ושתיים רבבה ואלף
 ```
