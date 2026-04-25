@@ -54,7 +54,7 @@ However, when numbers are tied to specific categories - such as years in a lifes
 בראשית כג' א'
 > וַיִּהְיוּ֙ חַיֵּ֣י שָׂרָ֔ה מֵאָ֥ה שָׁנָ֛ה וְעֶשְׂרִ֥ים שָׁנָ֖ה וְשֶׁ֣בַע שָׁנִ֑ים שְׁנֵ֖י חַיֵּ֥י שָׂרָֽה׃
 
-Variables are assumed to be categorized by default, hence the former is the official convention.
+Variables are assumed to be uncategorized by default, hence the former is the official convention.
 
 </details>
 
